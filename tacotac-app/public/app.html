@@ -854,13 +854,6 @@
         <div id="heroSub" style="color:#9C9082;font-size:14px;margin-top:8px;line-height:1.45;">Glisse ta capture, le renard te sort 3 répliques qui font mouche.</div>
       </div>
 
-      <!-- Nouveautés : montre aux utilisateurs que l'app vit (pastille tant que la version n'a pas été vue) -->
-      <button id="newsBtn" type="button" style="margin-top:12px;position:relative;z-index:2;display:flex;align-items:center;gap:8px;width:100%;background:rgba(255,90,31,.08);border:1px solid rgba(255,90,31,.3);border-radius:14px;padding:10px 13px;cursor:pointer;font:600 13px 'General Sans',sans-serif;color:#F4EEE2;text-align:left;">
-        <span id="newsDot" style="width:7px;height:7px;border-radius:50%;background:#FF5A1F;flex-shrink:0;box-shadow:0 0 0 3px rgba(255,90,31,.2);"></span>
-        <span style="flex:1;">Nouveau · <span id="newsLabel" style="color:#FF9A70;">mise à jour de novembre</span></span>
-        <span style="color:#9C9082;font-weight:500;font-size:14px;">→</span>
-      </button>
-
       <button id="demoBtn" style="margin-top:14px;width:100%;background:none;border:1px dashed #3A312A;color:#A79C90;font:600 13px 'General Sans',sans-serif;border-radius:14px;padding:12px;cursor:pointer;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:7px;transition:border-color .2s,color .2s;">▶️ Voir un exemple avant de te lancer</button>
 
       <input type="file" id="fileInput" accept="image/*" hidden>
@@ -1267,28 +1260,6 @@
         <div class="display" id="celebTitle" style="color:#fff;font-size:21px;line-height:1.15;margin-top:14px;"></div>
         <p id="celebMsg" style="color:#9C9082;font-size:14px;margin:9px 0 0;line-height:1.5;"></p>
         <button id="celebClose" class="cta" style="margin-top:18px;height:50px;font-size:15px;">Parfait 🦊</button>
-      </div>
-    </div>
-
-    <!-- ═══════════════ NOUVEAUTÉS ═══════════════ -->
-    <div class="gate-overlay" id="news">
-      <div class="gate-card" style="max-width:360px;text-align:left;">
-        <div style="display:flex;align-items:center;gap:10px;">
-          <div class="tt-avatar" style="width:36px;height:36px;"><img src="assets/fox_chill.png" alt=""></div>
-          <div>
-            <div class="display" style="color:#fff;font-size:20px;line-height:1.1;">Quoi de neuf</div>
-            <div style="color:#9C9082;font-size:12px;margin-top:2px;">Mise à jour · novembre 2026</div>
-          </div>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:12px;margin-top:18px;">
-          <div style="display:flex;gap:11px;"><span style="font-size:18px;line-height:1.2;">🎁</span><div><div style="color:#F4EEE2;font-size:14px;font-weight:600;">Ta 1re analyse est offerte</div><div style="color:#9C9082;font-size:12.5px;line-height:1.45;margin-top:2px;">Teste sur ta vraie conv, avec la même IA que le Premium. Sans carte.</div></div></div>
-          <div style="display:flex;gap:11px;"><span style="font-size:18px;line-height:1.2;">📚</span><div><div style="color:#F4EEE2;font-size:14px;font-weight:600;">Guides « Que répondre à… »</div><div style="color:#9C9082;font-size:12.5px;line-height:1.45;margin-top:2px;">« haha », « ok », « bonne nuit »… les messages qui bloquent, avec des réponses à copier. <a href="/repondre" style="color:#FF9A70;text-decoration:none;">Voir les guides →</a></div></div></div>
-          <div style="display:flex;gap:11px;"><span style="font-size:18px;line-height:1.2;">⚡</span><div><div style="color:#F4EEE2;font-size:14px;font-weight:600;">Envoi des captures plus rapide</div><div style="color:#9C9082;font-size:12.5px;line-height:1.45;margin-top:2px;">Les grosses captures sont allégées avant l'envoi : fini les erreurs sur les longs screenshots.</div></div></div>
-          <div style="display:flex;gap:11px;"><span style="font-size:18px;line-height:1.2;">📱</span><div><div style="color:#F4EEE2;font-size:14px;font-weight:600;">Réponses lisibles en entier sur mobile</div><div style="color:#9C9082;font-size:12.5px;line-height:1.45;margin-top:2px;">Plus de réplique coupée sur les petits écrans.</div></div></div>
-          <div style="display:flex;gap:11px;"><span style="font-size:18px;line-height:1.2;">🛡️</span><div><div style="color:#F4EEE2;font-size:14px;font-weight:600;">Service plus stable</div><div style="color:#9C9082;font-size:12.5px;line-height:1.45;margin-top:2px;">Si l'IA a un souci, tu ne perds jamais d'analyse.</div></div></div>
-        </div>
-        <p style="color:#6F665C;font-size:12px;margin:16px 0 0;line-height:1.45;">Une idée, un bug ? <a href="mailto:contact@taco-tac.app" style="color:#FF9A70;text-decoration:none;">Écris-nous</a> : on lit tout.</p>
-        <button id="newsClose" class="cta" style="margin-top:14px;height:48px;font-size:15px;">Compris 🦊</button>
       </div>
     </div>
 
@@ -1754,24 +1725,7 @@
     document.getElementById('celebClose').addEventListener('click',()=>celebOverlay.classList.remove('show'));
     celebOverlay.addEventListener('click',e=>{if(e.target===celebOverlay)celebOverlay.classList.remove('show');});
 
-    // ── Nouveautés : la pastille reste tant que CETTE version n'a pas été ouverte ──
-    const NEWS_VERSION='2026-11';
-    const newsOverlay=document.getElementById('news');
-    function newsSeen(){try{return localStorage.getItem('tt_news_seen')===NEWS_VERSION;}catch(e){return false;}}
-    function renderNewsDot(){
-      const d=document.getElementById('newsDot');if(d)d.style.visibility=newsSeen()?'hidden':'visible';
-      // l'accroche « analyse offerte » seulement à ceux qui peuvent encore en profiter
-      const l=document.getElementById('newsLabel');
-      if(l)l.textContent=(FUNNEL_HARD&&!quota.isPremium&&(!currentAccount||quota.freeAnalysis===true))?'ta 1re analyse est offerte':'mise à jour de novembre';
-    }
-    document.getElementById('newsBtn').addEventListener('click',()=>{
-      newsOverlay.classList.add('show');
-      try{localStorage.setItem('tt_news_seen',NEWS_VERSION);}catch(e){}
-      renderNewsDot();track('news_open',{version:NEWS_VERSION});
-    });
-    document.getElementById('newsClose').addEventListener('click',()=>newsOverlay.classList.remove('show'));
-    newsOverlay.addEventListener('click',e=>{if(e.target===newsOverlay)newsOverlay.classList.remove('show');});
-    // rendu appelé depuis applyQuota (quota/FUNNEL_HARD ne sont pas encore déclarés ici)
+
 
     // Toast générique (alerte quota, infos rapides)
     let toastTimer=null;
@@ -1819,7 +1773,6 @@
       document.querySelectorAll('.mode-lock').forEach(l=>l.style.display=quota.isPremium?'none':'inline');
       updatePhoto2Btn(); // rafraîchit le cadenas du bouton "photo 2"
       applyHardModeChrome();
-      renderNewsDot();
     }
     // "Comme un premium arriverait" : cache les cadenas/compteur. Purement cosmétique.
     // ⚠️ La carte Mensuel garde son « 3 jours offerts » : l'essai est TOUJOURS accordé par Stripe
