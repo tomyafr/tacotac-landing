@@ -319,6 +319,23 @@ export function releaseFreeAnalysis(account) {
   if (account) qFreeDelete.run(account.id);
 }
 
+// ── Emails marketing : désinscription + journal des campagnes (2026-11-26) ──
+// marketing_optout = 1 → plus aucun email marketing (campagnes). Les emails liés au compte
+// (paiement, bienvenue) ne sont pas concernés.
+try { db.exec('ALTER TABLE accounts ADD COLUMN marketing_optout INTEGER NOT NULL DEFAULT 0'); } catch { /* déjà migré */ }
+db.exec(`
+  CREATE TABLE IF NOT EXISTS broadcast_sends (
+    campaign TEXT NOT NULL,
+    email    TEXT NOT NULL,
+    sent_at  INTEGER NOT NULL,
+    PRIMARY KEY (campaign, email)
+  );
+`);
+const qOptOut = db.prepare('UPDATE accounts SET marketing_optout = 1 WHERE email = ?');
+export function setMarketingOptOut(email) {
+  return qOptOut.run(String(email || '').trim().toLowerCase()).changes > 0;
+}
+
 // ── Quota du Mode Entraînement (messages de chat IA, premium uniquement) ──
 // Séparé du quota d'analyses : une session de drague fait 20-40 messages, on ne veut
 // pas qu'elle vide les 25 analyses/jour. Texte seul → ~10x moins cher qu'une analyse image.

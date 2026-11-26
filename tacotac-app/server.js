@@ -32,7 +32,8 @@ import { consumeQuota, getStatus, activatePremium, syncSubscription, deactivateP
          recordCancellationFeedback, listCancellationFeedback, cancellationStats, getEmailByCustomerId,
          recordRevenueEvent, recordAttribution, getAttribution, recordFunnelStep, getDeviceIdByCustomerId,
          aiSpendToday, addAiSpend, claimAiAlert,
-         freeAnalysisAvailable, claimFreeAnalysis, releaseFreeAnalysis } from './db.js';
+         freeAnalysisAvailable, claimFreeAnalysis, releaseFreeAnalysis, setMarketingOptOut } from './db.js';
+import { checkUnsubToken } from './unsub.js';
 import { createPartnerRouter } from './partner.js';
 import { createRevenueRouter, computeSnapshot } from './revenue.js';
 import { createAcquisitionRouter } from './acquisition.js';
@@ -2240,7 +2241,7 @@ const LIFECYCLE = {
     subject: 'Bienvenue dans la meute 🦊',
     html: () => emailShell(`
       <h1 style="font-size:23px;margin:0 0 12px;text-align:center;color:#fff;">Plus jamais à court de réponse</h1>
-      <p style="color:#B5ABA0;font-size:15px;line-height:1.65;margin:0 0 18px;">Le principe : t'envoies le screenshot d'une conv qui te bloque, le renard te rend <b style="color:#fff;">3 répliques qui claquent</b> — classe, drôle ou spicy — en quelques secondes. T'as <b style="color:#fff;">3 analyses offertes chaque jour</b>.</p>
+      <p style="color:#B5ABA0;font-size:15px;line-height:1.65;margin:0 0 18px;">Le principe : t'envoies le screenshot d'une conv qui te bloque, le renard te rend <b style="color:#fff;">3 répliques qui claquent</b> — classe, drôle ou spicy — en quelques secondes. ${FUNNEL_HARD ? 'Ta <b style="color:#fff;">1re analyse est offerte</b>, avec la même IA que le Premium.' : 'T\'as <b style="color:#fff;">3 analyses offertes chaque jour</b>.'}</p>
       <div style="background:#0d0d0d;border:1px solid #262626;border-radius:14px;padding:16px 18px;color:#B5ABA0;font-size:13.5px;line-height:2;">
         <div>💬 <b style="color:#fff;">Répondre</b> — ta conv → la réplique parfaite</div>
         <div>✨ <b style="color:#fff;">DM</b> — son profil → le premier message qui accroche</div>
@@ -2254,7 +2255,7 @@ const LIFECYCLE = {
     // `promo` = { code, link } si le code Stripe a pu être créé, sinon null → version sans promo
     html: (promo) => emailShell(`
       <h1 style="font-size:23px;margin:0 0 12px;text-align:center;color:#fff;">Elle attend toujours ta réponse 👀</h1>
-      <p style="color:#B5ABA0;font-size:15px;line-height:1.65;margin:0 0 14px;">Tes <b style="color:#fff;">3 analyses gratuites</b> se sont rechargées cette nuit. Et si tu veux arrêter de compter : le renard t'offre <b style="color:#FF7A45;">-20% sur le Mensuel</b> — mais seulement pendant <b style="color:#fff;">24h</b>.</p>
+      <p style="color:#B5ABA0;font-size:15px;line-height:1.65;margin:0 0 14px;">${FUNNEL_HARD ? 'Ta <b style="color:#fff;">1re analyse offerte</b> t\'attend toujours si tu ne l\'as pas utilisée.' : 'Tes <b style="color:#fff;">3 analyses gratuites</b> se sont rechargées cette nuit.'} Et si tu veux arrêter de compter : le renard t'offre <b style="color:#FF7A45;">-20% sur le Mensuel</b> — mais seulement pendant <b style="color:#fff;">24h</b>.</p>
       ${promo ? `<div style="background:#0d0d0d;border:1.5px dashed rgba(255,122,69,.5);border-radius:14px;padding:18px;text-align:center;">
         <div style="color:#8A7F70;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;">Ton code -20%</div>
         <div style="font-size:27px;font-weight:800;letter-spacing:2px;color:#FF7A45;">${promo.code}</div>
@@ -3005,6 +3006,33 @@ app.get('/api/health', (req, res) => {
 // routes explicites
 app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
 app.get('/app', (req, res) => res.sendFile(path.join(__dirname, 'public', 'app.html')));
+
+// ── Désinscription des emails marketing (lien signé, voir unsub.js) ──
+// GET = page de confirmation avec un bouton (les antivirus de messagerie « cliquent » les
+// liens tout seuls : un GET qui désinscrit désinscrirait des gens qui n'ont rien demandé).
+// POST = désinscription réelle — c'est aussi ce que fait Gmail via List-Unsubscribe-Post.
+function unsubPage(title, body, form = '') {
+  return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tacotac · Désinscription</title></head>
+<body style="margin:0;background:#0b0b0b;font-family:Arial,Helvetica,sans-serif;color:#F4EEE2;">
+<div style="max-width:420px;margin:60px auto;padding:0 16px;text-align:center;">
+<img src="/assets/icon-192.png" width="56" height="56" alt="" style="border-radius:16px;">
+<h1 style="font-size:22px;margin:18px 0 10px;">${title}</h1>
+<p style="color:#B5ABA0;font-size:15px;line-height:1.6;margin:0;">${body}</p>${form}
+</div></body></html>`;
+}
+app.get('/desinscription', (req, res) => {
+  const e = String(req.query.e || ''), s = String(req.query.s || '');
+  if (!checkUnsubToken(e, s)) return res.status(400).send(unsubPage('Lien invalide', 'Ce lien de désinscription ne fonctionne pas. Écris-nous à contact@taco-tac.app.'));
+  const q = `e=${encodeURIComponent(e)}&s=${encodeURIComponent(s)}`;
+  res.send(unsubPage('Ne plus recevoir nos emails ?', `Tu ne recevras plus les nouveautés de Tacotac sur <b style="color:#fff;">${e.replace(/[<>&"]/g, '')}</b>. Ton compte reste actif.`,
+    `<form method="post" action="/desinscription?${q}" style="margin-top:24px;"><button style="background:#FF5C00;color:#fff;border:0;border-radius:13px;padding:15px 22px;font-size:16px;font-weight:700;cursor:pointer;width:100%;">Me désinscrire</button></form>`));
+});
+app.post('/desinscription', (req, res) => {
+  const e = String(req.query.e || ''), s = String(req.query.s || '');
+  if (!checkUnsubToken(e, s)) return res.status(400).send(unsubPage('Lien invalide', 'Ce lien de désinscription ne fonctionne pas. Écris-nous à contact@taco-tac.app.'));
+  setMarketingOptOut(e);
+  res.send(unsubPage('C’est fait ✓', 'Tu ne recevras plus nos emails de nouveautés. Le renard reste dispo sur <a href="/app" style="color:#FF7A45;">taco-tac.app</a> si besoin 🦊'));
+});
 
 app.listen(PORT, () => {
   console.log(`🌮 Tacotac en ligne sur http://localhost:${PORT}`);
