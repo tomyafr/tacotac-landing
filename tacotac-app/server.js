@@ -2140,6 +2140,10 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 // Envoi non bloquant d'un email vers le Google Sheet (collecte marketing).
 function pushToSheet(email, source) {
   if (!email) return;
+  // Un serveur lancé en local (tests) n'écrit jamais dans le vrai Sheet : le 26/11/26, 3 comptes
+  // de test « freeshot-…@tacotac.test » y sont arrivés depuis localhost. NODE_ENV n'est pas fiable
+  // ici (absent du process PM2 en prod), d'où le test sur PUBLIC_URL.
+  if (/localhost|127\.0\.0\.1/.test(PUBLIC_URL) || /\.test$/i.test(email)) return;
   const p = new URLSearchParams({ email, source, timestamp: new Date().toISOString() });
   fetch(`${WAITLIST_WEBHOOK}?${p}`).catch((e) => console.error('[sheet]', source, e?.message));
 }
