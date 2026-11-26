@@ -25,7 +25,18 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-14KLWFZXYY');
-    function track(ev, params){ try { gtag('event', ev, params || {}); } catch(e) {} }
+    // GA + entonnoir côté serveur (/api/track) : sans ce relais, les étapes paywall /
+    // choix du plan / QCM n'arrivaient jamais dans le dashboard acquisition (toujours 0).
+    const SERVER_STEPS = { paywall_view: 'paywall', plan_click: 'plan_click', qcm_complete: 'quiz_done' };
+    function track(ev, params){
+      try { gtag('event', ev, params || {}); } catch(e) {}
+      const step = SERVER_STEPS[ev];
+      if (step) {
+        const p = params || {};
+        try { fetch('/api/track', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ step, detail: String(p.context || p.plan || p.archetype || '') }) }); } catch(e) {}
+      }
+    }
   </script>
 
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
@@ -843,6 +854,13 @@
         <div id="heroSub" style="color:#9C9082;font-size:14px;margin-top:8px;line-height:1.45;">Glisse ta capture, le renard te sort 3 répliques qui font mouche.</div>
       </div>
 
+      <!-- Nouveautés : montre aux utilisateurs que l'app vit (pastille tant que la version n'a pas été vue) -->
+      <button id="newsBtn" type="button" style="margin-top:12px;position:relative;z-index:2;display:flex;align-items:center;gap:8px;width:100%;background:rgba(255,90,31,.08);border:1px solid rgba(255,90,31,.3);border-radius:14px;padding:10px 13px;cursor:pointer;font:600 13px 'General Sans',sans-serif;color:#F4EEE2;text-align:left;">
+        <span id="newsDot" style="width:7px;height:7px;border-radius:50%;background:#FF5A1F;flex-shrink:0;box-shadow:0 0 0 3px rgba(255,90,31,.2);"></span>
+        <span style="flex:1;">Nouveau · <span id="newsLabel" style="color:#FF9A70;">mise à jour de novembre</span></span>
+        <span style="color:#9C9082;font-weight:500;font-size:14px;">→</span>
+      </button>
+
       <button id="demoBtn" style="margin-top:14px;width:100%;background:none;border:1px dashed #3A312A;color:#A79C90;font:600 13px 'General Sans',sans-serif;border-radius:14px;padding:12px;cursor:pointer;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:7px;transition:border-color .2s,color .2s;">▶️ Voir un exemple avant de te lancer</button>
 
       <input type="file" id="fileInput" accept="image/*" hidden>
@@ -1249,6 +1267,27 @@
         <div class="display" id="celebTitle" style="color:#fff;font-size:21px;line-height:1.15;margin-top:14px;"></div>
         <p id="celebMsg" style="color:#9C9082;font-size:14px;margin:9px 0 0;line-height:1.5;"></p>
         <button id="celebClose" class="cta" style="margin-top:18px;height:50px;font-size:15px;">Parfait 🦊</button>
+      </div>
+    </div>
+
+    <!-- ═══════════════ NOUVEAUTÉS ═══════════════ -->
+    <div class="gate-overlay" id="news">
+      <div class="gate-card" style="max-width:360px;text-align:left;">
+        <div style="display:flex;align-items:center;gap:10px;">
+          <div class="tt-avatar" style="width:36px;height:36px;"><img src="assets/fox_chill.png" alt=""></div>
+          <div>
+            <div class="display" style="color:#fff;font-size:20px;line-height:1.1;">Quoi de neuf</div>
+            <div style="color:#9C9082;font-size:12px;margin-top:2px;">Mise à jour · novembre 2026</div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-top:18px;">
+          <div style="display:flex;gap:11px;"><span style="font-size:18px;line-height:1.2;">🎁</span><div><div style="color:#F4EEE2;font-size:14px;font-weight:600;">Ta 1re analyse est offerte</div><div style="color:#9C9082;font-size:12.5px;line-height:1.45;margin-top:2px;">Teste sur ta vraie conv, avec la même IA que le Premium. Sans carte.</div></div></div>
+          <div style="display:flex;gap:11px;"><span style="font-size:18px;line-height:1.2;">⚡</span><div><div style="color:#F4EEE2;font-size:14px;font-weight:600;">Envoi des captures plus rapide</div><div style="color:#9C9082;font-size:12.5px;line-height:1.45;margin-top:2px;">Les grosses captures sont allégées avant l'envoi : fini les erreurs sur les longs screenshots.</div></div></div>
+          <div style="display:flex;gap:11px;"><span style="font-size:18px;line-height:1.2;">📱</span><div><div style="color:#F4EEE2;font-size:14px;font-weight:600;">Réponses lisibles en entier sur mobile</div><div style="color:#9C9082;font-size:12.5px;line-height:1.45;margin-top:2px;">Plus de réplique coupée sur les petits écrans.</div></div></div>
+          <div style="display:flex;gap:11px;"><span style="font-size:18px;line-height:1.2;">🛡️</span><div><div style="color:#F4EEE2;font-size:14px;font-weight:600;">Service plus stable</div><div style="color:#9C9082;font-size:12.5px;line-height:1.45;margin-top:2px;">Si l'IA a un souci, tu ne perds jamais d'analyse.</div></div></div>
+        </div>
+        <p style="color:#6F665C;font-size:12px;margin:16px 0 0;line-height:1.45;">Une idée, un bug ? <a href="mailto:contact@taco-tac.app" style="color:#FF9A70;text-decoration:none;">Écris-nous</a> : on lit tout.</p>
+        <button id="newsClose" class="cta" style="margin-top:14px;height:48px;font-size:15px;">Compris 🦊</button>
       </div>
     </div>
 
@@ -1714,6 +1753,25 @@
     document.getElementById('celebClose').addEventListener('click',()=>celebOverlay.classList.remove('show'));
     celebOverlay.addEventListener('click',e=>{if(e.target===celebOverlay)celebOverlay.classList.remove('show');});
 
+    // ── Nouveautés : la pastille reste tant que CETTE version n'a pas été ouverte ──
+    const NEWS_VERSION='2026-11';
+    const newsOverlay=document.getElementById('news');
+    function newsSeen(){try{return localStorage.getItem('tt_news_seen')===NEWS_VERSION;}catch(e){return false;}}
+    function renderNewsDot(){
+      const d=document.getElementById('newsDot');if(d)d.style.visibility=newsSeen()?'hidden':'visible';
+      // l'accroche « analyse offerte » seulement à ceux qui peuvent encore en profiter
+      const l=document.getElementById('newsLabel');
+      if(l)l.textContent=(FUNNEL_HARD&&!quota.isPremium&&(!currentAccount||quota.freeAnalysis===true))?'ta 1re analyse est offerte':'mise à jour de novembre';
+    }
+    document.getElementById('newsBtn').addEventListener('click',()=>{
+      newsOverlay.classList.add('show');
+      try{localStorage.setItem('tt_news_seen',NEWS_VERSION);}catch(e){}
+      renderNewsDot();track('news_open',{version:NEWS_VERSION});
+    });
+    document.getElementById('newsClose').addEventListener('click',()=>newsOverlay.classList.remove('show'));
+    newsOverlay.addEventListener('click',e=>{if(e.target===newsOverlay)newsOverlay.classList.remove('show');});
+    // rendu appelé depuis applyQuota (quota/FUNNEL_HARD ne sont pas encore déclarés ici)
+
     // Toast générique (alerte quota, infos rapides)
     let toastTimer=null;
     function toast(msg,ms){
@@ -1742,6 +1800,10 @@
     let FUNNEL_HARD = false;
 
     let currentAccount = null; // {email, plan, viaGoogle} ou null
+    // 1ère analyse offerte (hard paywall) : chaque compte a droit à 1 Réplique gratuite, à vie.
+    // Un visiteur sans compte y a droit en créant le sien ; le serveur reste seul juge.
+    function freeShotLeft(){return FUNNEL_HARD&&mode==='reply'&&!quota.isPremium&&(!currentAccount||quota.freeAnalysis===true);}
+    function isGated(){return (MODES[mode].premium||(FUNNEL_HARD&&mode==='reply'&&!freeShotLeft()))&&!quota.isPremium;}
     function applyQuota(q) {
       if (q) {
         quota = q;
@@ -1756,22 +1818,20 @@
       document.querySelectorAll('.mode-lock').forEach(l=>l.style.display=quota.isPremium?'none':'inline');
       updatePhoto2Btn(); // rafraîchit le cadenas du bouton "photo 2"
       applyHardModeChrome();
+      renderNewsDot();
     }
-    // "Comme un premium arriverait" : cache les cadenas/compteur et adapte la copie du paywall
-    // mensuel (pas d'essai pendant le test). Purement cosmétique — le vrai gating ne change pas ici.
+    // "Comme un premium arriverait" : cache les cadenas/compteur. Purement cosmétique.
+    // ⚠️ La carte Mensuel garde son « 3 jours offerts » : l'essai est TOUJOURS accordé par Stripe
+    // (voir TRIAL_DAYS dans server.js). On la masquait ici jusqu'au 26/11/26 — le client recevait
+    // l'essai sans jamais l'avoir vu annoncé, donc l'argument n°1 du paywall était perdu.
     function applyHardModeChrome(){
       if(!FUNNEL_HARD)return;
       document.querySelectorAll('.mode-lock').forEach(l=>l.style.display='none');
       const q=document.getElementById('quota');
-      if(q&&!quota.isPremium)q.style.display='none';
-      const m=document.querySelector('.plan-opt[data-plan="monthly"]');
-      if(m&&!m.dataset.hardPatched){
-        m.dataset.cta='Passer au Premium mensuel';
-        m.dataset.sub='9,99€/mois · Résiliable à tout moment';
-        const badge=m.querySelector('.plan-badge');if(badge)badge.style.display='none';
-        const subEl=m.querySelector('span[style*="margin-top:2px"]');
-        if(subEl)subEl.textContent='Résiliable à tout moment';
-        m.dataset.hardPatched='1';
+      if(q&&!quota.isPremium){
+        // compteur caché en hard paywall… sauf pour annoncer l'analyse offerte encore dispo
+        if(currentAccount&&quota.freeAnalysis===true){q.style.display='';q.textContent='🎁 1 analyse offerte';q.style.color='#FF9A70';q.style.borderColor='rgba(255,90,31,.4)';}
+        else q.style.display='none';
       }
     }
     function renderAccountBtn() {
@@ -1823,10 +1883,33 @@
     ['dragleave','drop'].forEach(ev=>dropzone.addEventListener(ev,e=>{e.preventDefault();dropzone.classList.remove('drag');}));
     dropzone.addEventListener('drop',e=>{const f=e.dataTransfer.files[0];if(f&&f.type.startsWith('image/'))loadImage(f);});
 
+    // Réduit les captures lourdes avant envoi : une capture iPhone en PNG dépassait la limite
+    // du serveur (12 Mo, image envoyée en double) → « request entity too large », 44 fois en prod.
+    // L'IA ramène de toute façon l'image à ~2048 px : au-delà, c'est du poids pour rien.
+    // Une petite image (< 1,2 Mo) passe telle quelle ; en cas d'échec, on garde l'originale.
+    function shrinkImage(dataUrl){
+      return new Promise(resolve=>{
+        if(!dataUrl||dataUrl.length<1200000)return resolve(dataUrl);
+        const img=new Image();
+        img.onload=()=>{
+          try{
+            const MAX=2048,s=Math.min(1,MAX/Math.max(img.naturalWidth,img.naturalHeight));
+            const c=document.createElement('canvas');
+            c.width=Math.round(img.naturalWidth*s);c.height=Math.round(img.naturalHeight*s);
+            const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);
+            ctx.drawImage(img,0,0,c.width,c.height);
+            const out=c.toDataURL('image/jpeg',0.88);
+            resolve(out.length<dataUrl.length?out:dataUrl);
+          }catch(e){resolve(dataUrl);}
+        };
+        img.onerror=()=>resolve(dataUrl);
+        img.src=dataUrl;
+      });
+    }
     function loadImage(file){
       const reader=new FileReader();
-      reader.onload=ev=>{
-        imageDataUrl=ev.target.result;
+      reader.onload=async ev=>{
+        imageDataUrl=await shrinkImage(ev.target.result);
         dzPreview.src=imageDataUrl;dzPreview.style.display='block';
         dzEmpty.style.display='none';dropzone.classList.add('has-img');
         hasImage=true;analyzeBtn.disabled=false;
@@ -1861,8 +1944,8 @@
     fileInput2.addEventListener('change',e=>{
       const f=e.target.files[0];if(!f)return;
       const reader=new FileReader();
-      reader.onload=ev=>{
-        imageDataUrl2=ev.target.result;
+      reader.onload=async ev=>{
+        imageDataUrl2=await shrinkImage(ev.target.result);
         dzPreview2.src=imageDataUrl2;dzPreview2.style.display='block';
         dropzone.classList.add('two');
         updatePhoto2Btn();track('photo2_added');
@@ -2023,7 +2106,8 @@
           if(data.quota)applyQuota(data.quota); // maj du compteur depuis le serveur
           track('analyze_done',{source:data.source||'?',mode});
           // moment chaud : préviens AVANT le mur (le paywall ne sera pas une surprise)
-          if(!quota.isPremium&&quota.remaining===1){setTimeout(()=>toast('⚠️ Plus qu\'1 analyse gratuite aujourd\'hui'),2600);track('quota_last_warning');}
+          if(data.freeShot){setTimeout(()=>toast('🎁 Ta 1re analyse était offerte — la suite en Premium',4200),2600);track('free_shot_used');}
+          else if(!FUNNEL_HARD&&!quota.isPremium&&quota.remaining===1){setTimeout(()=>toast('⚠️ Plus qu\'1 analyse gratuite aujourd\'hui'),2600);track('quota_last_warning');}
         }
       }catch(e){
         replies=null; // showResults gèrera le fallback (timeout inclus : abort → AbortError ici)
@@ -3121,7 +3205,7 @@
     // Après création de compte : lance la VRAIE analyse si l'outil est accessible, sinon
     // le tease flouté (funnel hard paywall, ou outil premium en freemium) — jamais les deux.
     function resumeAfterAuth(){
-      if((MODES[mode].premium||(FUNNEL_HARD&&mode==='reply'))&&!quota.isPremium){startTeasePaywall();}
+      if(isGated()){startTeasePaywall();}
       else if(mode==='bio'){runBio();}
       else{runAnalyse();}
     }
@@ -3130,7 +3214,9 @@
       const title=document.getElementById('authTitle'),sub=document.getElementById('authSubText');
       if(authContext==='analysis'){
         title.textContent=mode==='opener'?'Tes DM sont prêts 🎉':'Tes répliques sont prêtes 🎉';
-        sub.innerHTML='Crée ton compte <span style="color:#FF7A45;font-weight:600;">gratuit</span> (10 sec) pour les découvrir — et 3 analyses offertes chaque jour.';
+        sub.innerHTML=FUNNEL_HARD
+          ?'Crée ton compte <span style="color:#FF7A45;font-weight:600;">gratuit</span> (10 sec) pour les découvrir — ta 1re analyse est offerte.'
+          :'Crée ton compte <span style="color:#FF7A45;font-weight:600;">gratuit</span> (10 sec) pour les découvrir — et 3 analyses offertes chaque jour.';
       }else{
         title.textContent='Ton compte 🦊';
         sub.innerHTML='Retrouve ton Premium et tes réglages sur <span style="color:#FF7A45;font-weight:600;">tous tes appareils</span>.';
@@ -3491,7 +3577,7 @@
         if(bioInput.value.trim().length<5)return;
       }else if(!hasImage)return;
       // outil premium + gratuit → paywall à la réponse (funnel hard paywall : reply aussi, dès la 1ère fois)
-      const gated=(MODES[mode].premium||(FUNNEL_HARD&&mode==='reply'))&&!quota.isPremium;
+      const gated=isGated();
       // Funnel hard paywall : compte (Google/email) obligatoire avant même de voir le tease, sur tous les outils —
       // comme le mur d'inscription qui existe déjà pour le mode Réplique en freemium.
       if(FUNNEL_HARD&&gated&&!currentAccount){startTeaseAnalyse();return;}

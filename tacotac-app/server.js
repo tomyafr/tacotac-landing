@@ -31,7 +31,8 @@ import { consumeQuota, getStatus, activatePremium, syncSubscription, deactivateP
          getCollaboratorByPromoId, recordSale, completeQuiz,
          recordCancellationFeedback, listCancellationFeedback, cancellationStats, getEmailByCustomerId,
          recordRevenueEvent, recordAttribution, getAttribution, recordFunnelStep, getDeviceIdByCustomerId,
-         aiSpendToday, addAiSpend, claimAiAlert } from './db.js';
+         aiSpendToday, addAiSpend, claimAiAlert,
+         freeAnalysisAvailable, claimFreeAnalysis, releaseFreeAnalysis } from './db.js';
 import { createPartnerRouter } from './partner.js';
 import { createRevenueRouter, computeSnapshot } from './revenue.js';
 import { createAcquisitionRouter } from './acquisition.js';
@@ -830,7 +831,8 @@ function accountView(account) {
   return { email: account.email, plan: effectivePlan(account), viaGoogle: Boolean(account.google_id) };
 }
 function fullStatus(req) {
-  return { ...getStatus(req.deviceId, req.account), account: accountView(req.account), funnelHard: FUNNEL_HARD };
+  return { ...getStatus(req.deviceId, req.account), account: accountView(req.account), funnelHard: FUNNEL_HARD,
+           freeAnalysis: FUNNEL_HARD && freeAnalysisAvailable(req.account, req.deviceId) };
 }
 
 // ── Mots de passe : scrypt natif Node (pas de dépendance à compiler) ──
@@ -2507,6 +2509,7 @@ app.get('/api/checkout/confirm', async (req, res) => {
 
 // ── Endpoint IA ─────────────────────────────────────────────────
 app.post('/api/analyze', analyzeLimiter, async (req, res) => {
+  let releaseFree = () => {}; // rend l'analyse offerte si l'IA échoue (défini plus bas une fois réservée)
   try {
     const deviceId = attachDevice(req, res);
     recordFunnelStep(deviceId, 'analyze');
@@ -2530,8 +2533,10 @@ app.post('/api/analyze', analyzeLimiter, async (req, res) => {
     // un gratuit qui force l'appel ne perd pas un crédit.
     const mode = ['opener', 'coach'].includes(req.body?.mode) ? req.body.mode : 'reply';
     const isPremiumUser = getStatus(deviceId, req.account).isPremium;
-    // Funnel hard paywall : le mode reply aussi passe premium-only (zéro analyse gratuite, même la 1ère).
-    if ((mode !== 'reply' || FUNNEL_HARD) && !isPremiumUser) {
+    // Funnel hard paywall : le mode reply passe premium-only, SAUF la 1ère analyse offerte
+    // à chaque compte (1 seule, à vie, verrouillée compte + appareil — voir free_analyses).
+    const freeShot = FUNNEL_HARD && mode === 'reply' && !isPremiumUser && freeAnalysisAvailable(req.account, deviceId);
+    if ((mode !== 'reply' || FUNNEL_HARD) && !isPremiumUser && !freeShot) {
       return res.status(403).json({ error: 'Cet outil est réservé aux Premium.', code: 'premium_required' });
     }
     if (!isPremiumUser && dataUrls.length > 1) dataUrls = dataUrls.slice(0, 1); // la 2e photo est un avantage premium
@@ -2547,9 +2552,18 @@ app.post('/api/analyze', analyzeLimiter, async (req, res) => {
       else if (quota.reason === 'ip') error = "Limite gratuite atteinte pour aujourd'hui. Passe en Premium pour continuer.";
       return res.status(402).json({ error, code: 'quota_exceeded', quota });
     }
+    // Réservé maintenant (après le quota) : deux requêtes parallèles ne peuvent pas en profiter deux fois.
+    // Rendu (releaseFree) si l'IA ne livre pas : on ne brûle pas sa seule analyse sur une panne.
+    let freeClaimed = false;
+    if (freeShot) {
+      freeClaimed = claimFreeAnalysis(req.account, deviceId);
+      if (!freeClaimed) return res.status(403).json({ error: 'Cet outil est réservé aux Premium.', code: 'premium_required' });
+    }
+    releaseFree = () => { if (freeClaimed) { releaseFreeAnalysis(req.account); freeClaimed = false; } };
 
     const FB = mode === 'opener' ? OPENER_FALLBACK : FALLBACK;
     if (!process.env.OPENAI_API_KEY) {
+      releaseFree();
       // Pas de clé → fallback (le coach n'a pas de fallback crédible : il dit qu'il est indispo)
       if (mode === 'coach') return res.json({ coach: null, source: 'fallback', quota });
       return res.json({ replies: FB, source: 'fallback', quota });
@@ -2580,7 +2594,7 @@ app.post('/api/analyze', analyzeLimiter, async (req, res) => {
     }
 
     const completion = await aiCreate({
-      model: isPremiumUser ? MODEL_PREMIUM : MODEL,
+      model: (isPremiumUser || freeClaimed) ? MODEL_PREMIUM : MODEL, // l'analyse offerte montre la vraie qualité
       max_tokens: maxTok,
       messages: [
         { role: 'system', content: sys },
@@ -2598,6 +2612,7 @@ app.post('/api/analyze', analyzeLimiter, async (req, res) => {
 
     const call = completion.choices?.[0]?.message?.tool_calls?.[0];
     if (!call?.function?.arguments) {
+      releaseFree();
       if (mode === 'coach') return res.json({ coach: null, source: 'fallback', quota });
       return res.json({ replies: FB, source: 'fallback', quota });
     }
@@ -2638,13 +2653,14 @@ app.post('/api/analyze', analyzeLimiter, async (req, res) => {
     }
 
     res.json({
-      replies, source: 'ai', quota,
+      replies, source: 'ai', quota, freeShot: freeClaimed,
       // hors prod : expose la lecture de l'IA (rôles en mode reply, profil en mode opener)
       ...(process.env.NODE_ENV !== 'production' ? { debug: mode === 'opener'
         ? { profil_lu: out.profil_lu, accroches: out.accroches, brouillons: out.brouillons, critique: out.critique }
         : { dernier_message: out.dernier_message, cote: out.dernier_message_cote, analyse: out.analyse, brouillons: out.brouillons, critique: out.critique } } : {}),
     });
   } catch (err) {
+    releaseFree();
     console.error('[analyze] erreur:', err?.message || err);
     // On dégrade proprement plutôt que de casser l'app
     res.json({ replies: FALLBACK, source: 'fallback', warning: 'ia_indisponible' });

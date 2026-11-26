@@ -286,6 +286,39 @@ export function consumeQuota(deviceId, ip, account = null) {
            emailBonusClaimed: Boolean(user.email_bonus_claimed) };
 }
 
+// ── 1ère analyse offerte (funnel hard paywall) ──
+// Ajouté le 2026-11-26 : la LP promettait du gratuit alors que le hard paywall n'en
+// donnait aucun. Chaque compte gratuit a droit à 1 seule analyse « Réplique », à vie.
+// Verrou double : par compte ET par appareil (sinon : nouveau compte Google = nouvelle analyse).
+db.exec(`
+  CREATE TABLE IF NOT EXISTS free_analyses (
+    account_id INTEGER PRIMARY KEY,
+    device_id  TEXT,
+    used_at    INTEGER NOT NULL
+  );
+  CREATE INDEX IF NOT EXISTS idx_free_analyses_device ON free_analyses(device_id);
+`);
+const qFreeByAccount = db.prepare('SELECT 1 FROM free_analyses WHERE account_id = ?');
+const qFreeByDevice = db.prepare('SELECT 1 FROM free_analyses WHERE device_id = ?');
+const qFreeInsert = db.prepare('INSERT OR IGNORE INTO free_analyses (account_id, device_id, used_at) VALUES (?, ?, ?)');
+const qFreeDelete = db.prepare('DELETE FROM free_analyses WHERE account_id = ?');
+export function freeAnalysisAvailable(account, deviceId) {
+  if (!account) return false;
+  if (qFreeByAccount.get(account.id)) return false;
+  if (deviceId && qFreeByDevice.get(deviceId)) return false;
+  return true;
+}
+// Réserve le crédit AVANT l'appel IA (deux requêtes en parallèle ne peuvent pas en profiter).
+export function claimFreeAnalysis(account, deviceId) {
+  if (!freeAnalysisAvailable(account, deviceId)) return false;
+  qFreeInsert.run(account.id, deviceId || null, Math.floor(Date.now() / 1000));
+  return true;
+}
+// Rend le crédit si l'IA a échoué : l'utilisateur ne doit pas perdre sa seule analyse sur une panne.
+export function releaseFreeAnalysis(account) {
+  if (account) qFreeDelete.run(account.id);
+}
+
 // ── Quota du Mode Entraînement (messages de chat IA, premium uniquement) ──
 // Séparé du quota d'analyses : une session de drague fait 20-40 messages, on ne veut
 // pas qu'elle vide les 25 analyses/jour. Texte seul → ~10x moins cher qu'une analyse image.
