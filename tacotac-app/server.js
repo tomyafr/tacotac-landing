@@ -36,6 +36,7 @@ import { consumeQuota, getStatus, activatePremium, syncSubscription, deactivateP
 import { checkUnsubToken } from './unsub.js';
 import { createPartnerRouter } from './partner.js';
 import { createRevenueRouter, computeSnapshot } from './revenue.js';
+import { createSeoRouter } from './seo.js';
 import { createAcquisitionRouter } from './acquisition.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -2953,6 +2954,8 @@ app.use(createPartnerRouter({
 app.use(createRevenueRouter({ stripe, requireAdmin, prices: PRICES }));
 // Acquisition : quelle vidéo TikTok rapporte réellement de l'argent
 app.use(createAcquisitionRouter({ requireAdmin, publicUrl: PUBLIC_URL }));
+// Pages SEO « Que répondre à… » + sitemap.xml + robots.txt (voir seo.js)
+app.use(createSeoRouter({ publicUrl: PUBLIC_URL.includes('localhost') ? 'https://taco-tac.app' : PUBLIC_URL }).router);
 
 // ── Récap quotidien par email ───────────────────────────────────
 // Une fois par jour à l'heure choisie (Europe/Paris) : l'état du business en

@@ -1,0 +1,1034 @@
+{
+  "tu-fais-quoi-ce-week-end": {
+    "slug": "tu-fais-quoi-ce-week-end",
+    "last": "Tu fais quoi ce week-end ?",
+    "context": [
+      [
+        "moi",
+        "alors cette semaine, survie ou victoire ?"
+      ],
+      [
+        "elle",
+        "survie de justesse 😅"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "je compte juste rendre ton week-end un peu plus sympa, tu me donnes ton samedi ?",
+        "un café ou un verre, dis-moi quand tu veux faire de ce week-end le meilleur",
+        "faut bien marquer le coup si on a survécu à la semaine, vendredi soir ça te va ?"
+      ],
+      "drole": [
+        "survie jusqu'à vendredi et jte promets pas de tenir 3h debout après",
+        "je pensais me cacher du monde mais je pourrais changer d'avis pour toi",
+        "j'ai réservé une expédition canapé, t'es invitée à te joindre aux troupes"
+      ],
+      "spicy": [
+        "ce week-end ? je pensais t'emmener quelque part où le temps s'arrête… ou presque 😏",
+        "prépare-toi, j'ai prévu un truc où le réveil sera beaucoup trop tardif",
+        "si on refaisait la survie, mais cette fois à deux, chez moi, histoire de changer"
+      ],
+      "romantique": [
+        "j'imagine déjà ces moments simples avec toi, un dimanche qui s'étire doucement",
+        "on devrait transformer ce week-end en pause hors du temps, juste toi et moi",
+        "j'ai envie que ce week-end soit celui où on arrête le monde pour se découvrir"
+      ],
+      "mystere": [
+        "on verra bien si ce week-end tient ses promesses… ou pas",
+        "je garde quelques cartes pour ce week-end, la surprise te plaira",
+        "je viens de décider un truc pour samedi, mais chuuut c'est un secret"
+      ]
+    },
+    "titre_court": "Elle veut savoir ton plan",
+    "decodage": "Elle cherche à savoir si tu es dispo, ce qui peut ouvrir sur une sortie ou maintenir le contact. Le message est sobre, simple, sans pression, une invitation à partager un moment. C'est un point clé pour avancer ou freiner la conversation selon ta réponse. Elle teste ton initiative et ton enthousiasme.",
+    "erreurs": [
+      "Répondre par un simple oui/non sans proposer rien.",
+      "Faire trop long ou compliqué, perdre l'instant présent.",
+      "Ignorer sa question et changer de sujet brutalement."
+    ],
+    "regle": "Réponds vite avec un plan clair et une option pour l'inclure.",
+    "generated_at": "2026-11-26"
+  },
+  "haha": {
+    "slug": "haha",
+    "last": "haha",
+    "context": [
+      [
+        "moi",
+        "j'ai une théorie : les gens qui mettent l'ananas sur la pizza sont dangereux"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "clairement dangereux, mais jte pardonnerais si tu m'invites à goûter",
+        "t'as le smile, c'est déjà un bon début contre le côté dangereux",
+        "jvais devoir surveiller ta commande au resto, histoire de prévenir les dégâts"
+      ],
+      "drole": [
+        "jvais demander à la brigade anti-ananas de venir vérifier ta pizza",
+        "heureusement que t'as pas dit que t'aimais les anchois mdr",
+        "c'est officiel, t'es du genre à prendre des risques inutiles"
+      ],
+      "spicy": [
+        "c'est pas l'ananas qui est dangereux, c'est toi qui me rends fou",
+        "arrête de sourire comme ça tu vas transformer la soirée en incendie",
+        "tu vas me faire tester cette pizza, mais c'est toi que je vais goûter en premier"
+      ],
+      "romantique": [
+        "ton rire éclaire déjà la nuit, même avec une simple blague d'ananas",
+        "y'a quelque chose dans ton 'haha' qui me donne envie d'en savoir plus",
+        "ta légèreté est déjà un cadeau, le genre que je veux découvrir"
+      ],
+      "mystere": [
+        "y'a une histoire derrière ce 'haha' que je devine",
+        "on dirait que tu caches plus que tu ne laisses paraître",
+        "ce simple 'haha' cache un monde que j'ai envie de découvrir"
+      ]
+    },
+    "titre_court": "Réaction légère et sceptique",
+    "decodage": "Le 'haha' montre qu'elle a reçu ta blague, mais sans réelle adhésion. Elle reste prudente, elle n'est pas convaincue par ta théorie. C'est un moyen de rester détachée tout en gardant le contact.",
+    "erreurs": [
+      "Répondre avec trop d'insistance comme si ta théorie doit absolument la convaincre.",
+      "Essayer de forcer l'humour à ce stade, ça peut sembler lourd.",
+      "Ignorer cette réponse minimaliste et tenter un long discours pour expliquer ton point."
+    ],
+    "regle": "Reste léger, ne force pas, et donne-lui une ouverture simple pour rebondir.",
+    "generated_at": "2026-11-26"
+  },
+  "mdr": {
+    "slug": "mdr",
+    "last": "mdrr",
+    "context": [
+      [
+        "moi",
+        "jte préviens je suis nul en photos, la 3e c'était un accident"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "faudrait que tu t'habitues à mes ratés alors",
+        "un sourire et une photo floue, j'appelle ça un chef d'œuvre",
+        "j'espère que t'es prête à voir mes prochaines tentatives"
+      ],
+      "drole": [
+        "mdrr coup de bol que t'rigoles",
+        "jvais finir par croire que j'te fais rire vraiment",
+        "c'est peut-être un talent caché, photos ratées mais comique assuré"
+      ],
+      "spicy": [
+        "la 3e était un accident mais pas mon charme",
+        "faut que tu me voies en vrai pour confirmer le talent",
+        "si je suis nul en photo, j'suis sûrement pire en vrai"
+      ],
+      "romantique": [
+        "ton rire vaut bien plus qu'une photo parfaite",
+        "si mes photos sont ratées, c'est que tu me regardes trop peu",
+        "on s'en fout de la photo quand t'es là"
+      ],
+      "mystere": [
+        "ce n'était qu'un début, tu vas voir la suite",
+        "les accidents révèlent souvent le meilleur",
+        "je te garde la surprise pour la prochaine fois"
+      ]
+    },
+    "titre_court": "Rire léger et complice",
+    "decodage": "Elle trouve ce que tu as dit amusant. Ce 'mdrr' exprime une légèreté dans l'échange. Elle se détend et montre qu'elle apprécie ton honnêteté. C'est un petit signe de complicité naissante.",
+    "erreurs": [
+      "Répondre trop sérieusement ou avec lourdeur tue l'humour.",
+      "Ignorer ce rire pour passer à un sujet sérieux fait retomber l'ambiance.",
+      "Chercher à justifier ou t'excuser encore plus renforce la maladresse."
+    ],
+    "regle": "Reste léger, joue le jeu du rire et enchaîne avec un trait d'humour simple.",
+    "generated_at": "2026-11-26"
+  },
+  "et-toi": {
+    "slug": "et-toi",
+    "last": "et toi ?",
+    "context": [
+      [
+        "moi",
+        "tu fais quoi dans la vie ?"
+      ],
+      [
+        "elle",
+        "je suis en école de commerce, je finis en juin"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "je monte un business, ça mérite qu’on en parle autour d’un verre un de ces soirs",
+        "j’suis en train de construire un truc qui va bouger, tu veux en savoir plus ?",
+        "pas la peine d’en faire un exposé ici, mais j’ai prévu un bon plan pour toi"
+      ],
+      "drole": [
+        "j’suis officiellement pilote de siestes entre 14h et 16h, et toi ?",
+        "je suis vendeur de belles histoires, la prochaine c’est toi ou moi ?",
+        "expert en café chaud et conversations qui le deviennent aussi"
+      ],
+      "spicy": [
+        "je fais un truc qui me laisse du temps libre…pour toi…",
+        "ma vie est assez calme, mais ça pourrait changer si tu me donnes rendez-vous",
+        "je travaille dans un truc qui gagne à être découvert de près… chez moi par exemple"
+      ],
+      "romantique": [
+        "je construis quelque chose de solide, mais j’ai envie d’y ajouter une touche plus légère, comme une rencontre",
+        "j’écris mon histoire avec passion, et j’ai l’impression qu’un chapitre pourrait t’y appartenir",
+        "mon quotidien est un peu carré, mais il y a toujours de la place pour des imprévus charmants"
+      ],
+      "mystere": [
+        "j’ai un truc qui m’occupe, mais c’est plus intéressant quand c’est partagé en tête-à-tête",
+        "j’évolue dans un univers un peu secret, tu serais curieuse de découvrir ?",
+        "mon boulot ? disons que c’est assez spécial… on en parlera en temps voulu"
+      ]
+    },
+    "titre_court": "Ta vie pro ?",
+    "decodage": "Elle te renvoie la question pour en savoir plus sur toi. Ce \"et toi ?\" ouvre une porte pour partager ta situation actuelle. C'est un moment d'échange où elle teste ton investissement dans la conversation. La réponse doit être claire, intéressante et authenticité.",
+    "erreurs": [
+      "Répondre par un simple mot ou phrase trop courte, tu donnes pas envie de poursuivre.",
+      "Se perdre dans une longue explication compliquée, tu perds son intérêt rapide.",
+      "Ignorer de montrer un trait de personnalité ou une passion, ta réponse doit te démarquer."
+    ],
+    "regle": "Réponds simplement avec ce que tu fais en ce moment, ajoute une touche personnelle qui suscite sa curiosité.",
+    "generated_at": "2026-11-26"
+  },
+  "tu-cherches-quoi-ici": {
+    "slug": "tu-cherches-quoi-ici",
+    "last": "tu cherches quoi ici ?",
+    "context": [
+      [
+        "moi",
+        "salut, ton sourire sur la 2e photo est illégal"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "un banc, un bon verre et un dessert au chocolat, tu viens ?",
+        "je cherche quelqu'un avec ton sourire, c'est pour ça que j'ai swiper",
+        "je cherche pas, j'ai déjà trouvé mieux que ce que je cherchais"
+      ],
+      "drole": [
+        "un problème pour toi ou je peux continuer de sauver des sourires ?",
+        "je cherche ma dose de sourire du jour, tu assures",
+        "t'as raison de demander, je cherche à devenir ton pire faux message"
+      ],
+      "spicy": [
+        "je cherche surtout à te voir sourire en vrai",
+        "j'ai pas cherché longtemps avant de te trouver",
+        "je cherche un vice assez gourmand, tu crois que t'es partante ?"
+      ],
+      "romantique": [
+        "je cherche un joli parce-que dans un monde de pourquoi",
+        "je cherche quelqu'un à qui offrir un sourire sincère",
+        "je cherche une raison d'avoir des papillons aujourd'hui"
+      ],
+      "mystere": [
+        "je cherche ce que je ne sais pas encore",
+        "je cherche des surprises qui valent le détour",
+        "je cherche quelque chose qui mérite le coup d'œil"
+      ]
+    },
+    "titre_court": "Motivations sur la plateforme",
+    "decodage": "Elle veut comprendre tes intentions pour éviter les malentendus ou pertes de temps. Ce message est une ouverture pour clarifier ce que chacun cherche. Elle teste si tu es sérieux et aligné avec ce qu'elle attend. C'est un moment clé pour être clair et sincère.",
+    "erreurs": [
+      "Répondre vaguement ou évasivement, ce qui donne l'impression de manque de sérieux.",
+      "Se lancer dans un monologue trop long, qui fait fuir ou perdre l'attention.",
+      "Répondre avec humour déplacé qui peut être mal perçu comme du second degré."
+    ],
+    "regle": "Sois clair, sincère et direct sur tes intentions en une phrase simple.",
+    "generated_at": "2026-11-26"
+  },
+  "ok": {
+    "slug": "ok",
+    "last": "ok",
+    "context": [
+      [
+        "moi",
+        "je t'emmène dans le meilleur bar à cocktails de la ville, tu me diras merci"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "rdv samedi 20h, prépare toi à une explosion de saveurs",
+        "ok c'est noté, mais c'est moi qui vais finir par te faire dire merci",
+        "t'as choisi une tenue de soirée ou je dois te conseiller ?"
+      ],
+      "drole": [
+        "ok super t'as intérêt à aimer les surprises",
+        "j'espère que t'es prête à avaler plus que des cocktails",
+        "attends toi à regretter de pas venir plus tôt"
+      ],
+      "spicy": [
+        "je t'attends avec ce sourire qui va te faire oublier le cocktail",
+        "même avec un ok aussi froid je sens la pression monter",
+        "tu prépares ton palais ou tu préfères que je m'occupe du reste ?"
+      ],
+      "romantique": [
+        "ok c'est le début d'une soirée qui va déborder de souvenirs",
+        "ce soir le bar ne sera pas le seul endroit où on va briller",
+        "j'aime bien quand un simple ok cache un peu de cette impatience qu'on partage"
+      ],
+      "mystere": [
+        "ok, t'as pas l'air du genre à dire ça pour rien",
+        "ce 'ok' cache sûrement plus que tu veux bien montrer",
+        "ok, on va voir qui sera le premier à craquer ce soir"
+      ]
+    },
+    "titre_court": "Réponse courte et neutre",
+    "decodage": "Un 'ok' seul signifie souvent un manque d'enthousiasme ou un besoin de plus d'infos. Elle valide ta proposition mais sans réelle impulsion pour continuer. Le dialogue est à un moment clé : soit tu relances avec du contenu intéressant, soit la conversation stagne. Ce message demande une réponse qui ravive l'intérêt.",
+    "erreurs": [
+      "Répondre par un message aussi court ou froid, tu risques de tuer la dynamique.",
+      "Insister lourdement ou presser pour une réponse plus engageante peut la bloquer.",
+      "Passer trop vite à une autre proposition sans rebondir sur ce 'ok' peut sembler insensible."
+    ],
+    "regle": "Recharge l'énergie de la conversation avec un message simple, positif et engageant.",
+    "generated_at": "2026-11-26"
+  },
+  "bonne-nuit": {
+    "slug": "bonne-nuit",
+    "last": "bonne nuit 😴",
+    "context": [
+      [
+        "moi",
+        "bon je te laisse dormir, tu bosses tôt demain non ?"
+      ],
+      [
+        "elle",
+        "ouiii 7h 😩"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "t'as intérêt à rêver de moi alors, 7h c'est tôt mais j'suis un bon réveil",
+        "demain 7h c'est hardcore mais je te parie que t'es la plus fraîche au boulot",
+        "je te souhaite une nuit aussi douce que je voudrais être à côté de toi"
+      ],
+      "drole": [
+        "dors pas trop bien sinon jme sens exclu",
+        "déjà prête à dominer ta journée ou tu vas juste survivre ?",
+        "si t'es aussi fatiguée que moi demain ça va être un carnage"
+      ],
+      "spicy": [
+        "faut que tu sois bien reposée, car demain je risque de te voler un peu de ton énergie…",
+        "bonne nuit, et fais attention, j'ai prévu de te réveiller autrement que par un message demain",
+        "si à 7h tu dors encore, c'est chez moi que tu devras finir la nuit"
+      ],
+      "romantique": [
+        "que cette nuit t'apporte le calme qu'un lendemain chargé ne peut offrir",
+        "je te souhaite une nuit paisible, pleine de rêves où je serais près de toi",
+        "même à 7h, j'espère que tu sentiras que quelqu'un pense à toi"
+      ],
+      "mystere": [
+        "ces heures où tout dort, c'est là que les surprises commencent",
+        "bonne nuit, je te laisse avec tes pensées, j'espère qu'elles sont intéressantes",
+        "on raconte que ceux qui se couchent tôt ont des histoires à révéler"
+      ]
+    },
+    "titre_court": "Bonne nuit, fatiguée",
+    "decodage": "Elle confirme qu'elle va dormir et qu'elle est fatiguée à cause du travail tôt demain. Ce message marque généralement la fin de la conversation pour la soirée. Elle montre qu'elle est polie et respectueuse en te souhaitant une bonne nuit aussi. C'est un moment où il faut respecter sa fatigue et ne pas relancer.",
+    "erreurs": [
+      "Relancer la conversation alors qu'elle annonce vouloir dormir.",
+      "Ignorer son message et ne pas lui souhaiter bonne nuit en retour.",
+      "Envoyer un message trop long ou intense à cette heure."
+    ],
+    "regle": "Réponds courte et sympa, souhaite-lui une bonne nuit et ferme doucement la discussion.",
+    "generated_at": "2026-11-26"
+  },
+  "tu-fais-quoi-dans-la-vie": {
+    "slug": "tu-fais-quoi-dans-la-vie",
+    "last": "tu fais quoi dans la vie toi ?",
+    "context": [
+      [
+        "moi",
+        "salut ! ta photo au ski, tu gères ou tu fais semblant ?"
+      ],
+      [
+        "elle",
+        "je fais semblant 😂"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "chercheur en détections de trésors cachés, j'espère que t'es prête à faire partie du prochain",
+        "j'écris des scénarios, mais celui là je le joue en live avec toi",
+        "je bosse dans un domaine qui ferait tourner ta tête, t'as déjà les billets ?"
+      ],
+      "drole": [
+        "je suis astronaute démissionnaire, j'ai préféré explorer ton regard",
+        "après une carrière dans le surf sur canapé je me lance dans la vraie vie",
+        "j'étais roi des siestes professionnelles, maintenant je fais genre d'être productif"
+      ],
+      "spicy": [
+        "mon job ? rendre ta journée plus intéressante, tu veux voir comment",
+        "je pourrais dire que je suis pilote de charme, ça te va ?",
+        "je fais dans l'art de te faire sourire, avec option suite chez moi"
+      ],
+      "romantique": [
+        "je cultive des rêves et des sourires, toi tu récoltes quoi dans ta vie ?",
+        "je tisse des histoires qu'on pourrait écrire à deux",
+        "mon métier c'est de faire de chaque jour une aventure digne d'un roman"
+      ],
+      "mystere": [
+        "je fais des choses dont je ne parle qu'à ceux qui savent écouter",
+        "mon métier est une énigme, mais ça pourrait t'intéresser",
+        "je préfère garder ça secret jusqu'à notre premier vrai échange"
+      ]
+    },
+    "titre_court": "Elle s'intéresse à toi",
+    "decodage": "Elle cherche à mieux te connaître au-delà des photos. Cette question montre qu'elle veut établir une connexion plus personnelle. Elle teste aussi ta capacité à parler de toi avec simplicité et authenticité. C'est un moment clé pour créer de la complicité.",
+    "erreurs": [
+      "Répondre par une phrase vague ou trop banale.",
+      "Donner une réponse trop sérieuse ou professionnelle sans légèreté.",
+      "Se lancer dans un monologue qui tue le rythme de la conversation."
+    ],
+    "regle": "Réponds avec sincérité et une pointe d'humour sans trop en faire.",
+    "generated_at": "2026-11-26"
+  },
+  "je-suis-occupee": {
+    "slug": "je-suis-occupee",
+    "last": "désolée je suis super occupée en ce moment",
+    "context": [
+      [
+        "moi",
+        "on se fait un verre cette semaine ?"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "pas grave j'attends ton planning de ministre alors",
+        "tu sauras quand tu veux un vrai verre tranquille",
+        "préviens moi quand tu finis d'être super occupée"
+      ],
+      "drole": [
+        "super occupée ? t'as un master en multitasking ou quoi",
+        "laissez passer la candidate la plus occupée de l'année",
+        "surbookée comme une rockstar, jte prépare les backstages"
+      ],
+      "spicy": [
+        "j'espère que t'es aussi dispo pour autre chose que boulot…",
+        "ta soirée est libre pour un verre, ou tu préfères que je vienne la libérer ?",
+        "je parie que tu bluffes sur ton planning… j'verrai ça direct chez moi"
+      ],
+      "romantique": [
+        "et pendant que tu cours partout, moi je note chaque instant où tu pourrais souffler",
+        "j'espère que même dans ta course, tu trouveras un moment pour un verre à deux",
+        "tes journées chargées me donnent envie de faire une pause pour toi"
+      ],
+      "mystere": [
+        "je me demande jusqu'où va cette occupation",
+        "ça sent le plan secret cette histoire",
+        "ton emploi du temps cache quelque chose de plus intéressant"
+      ]
+    },
+    "titre_court": "Trop occupée en ce moment",
+    "decodage": "Elle te dit qu'elle n'a pas beaucoup de temps pour le moment. Ce n'est pas forcément un refus, juste une indication qu'elle est prise. Elle peut aussi tester ta patience et ton respect de son rythme. Il faut comprendre qu'elle souhaite de la flexibilité sans perdre le contact.",
+    "erreurs": [
+      "Insister lourdement pour fixer un rendez-vous malgré son emploi du temps chargé.",
+      "Répondre de manière froide ou distante en prenant cela pour un rejet.",
+      "Ne pas proposer une alternative légère ou un message rassurant."
+    ],
+    "regle": "Montre que tu respectes son temps tout en gardant l’envie et l’ouverture dans la conversation.",
+    "generated_at": "2026-11-26"
+  },
+  "pas-dispo-cette-semaine": {
+    "slug": "pas-dispo-cette-semaine",
+    "last": "cette semaine c'est mort pour moi",
+    "context": [
+      [
+        "moi",
+        "jeudi soir, un verre, toi et moi ?"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "ok jeudi alors on cale ça",
+        "cette semaine morte mais dimanche en vie",
+        "j'ai une table annulée si tu changes d'avis"
+      ],
+      "drole": [
+        "jeudi c'est déjà réservé pour un autre jour",
+        "cette semaine ou la prochaine, on commence à jouer ?",
+        "dommage ça veut dire que je dois déjà réfléchir à dimanche"
+      ],
+      "spicy": [
+        "cette semaine morte mais dimanche en vie",
+        "j'ai une table annulée si tu changes d'avis",
+        "je me dis que tu préfères peut-être un date sans horloge"
+      ],
+      "romantique": [
+        "j'aurais aimé que jeudi soit le début d'une belle histoire",
+        "elle m'écrira quand le moment sera bon, je serai là",
+        "le vrai bon moment n'est jamais le plus simple à trouver, mais il vaut tout"
+      ],
+      "mystere": [
+        "cette semaine c'est mort, mais il y a des semaines qui valent mieux que d'autres",
+        "cette semaine c'est mort, mais j'aime les exceptions",
+        "jeudi c'est mort, mais j'ai d'autres idées que tu découvriras peut-être"
+      ]
+    },
+    "titre_court": "Semaine trop chargée",
+    "decodage": "Elle indique qu'elle n'a pas de dispo cette semaine, sans fermer définitivement la porte. Souvent, c’est une manière polie de repousser un rendez-vous sans dire non frontalement. Elle cherche à maintenir un échange sans s'engager immédiatement. C’est un moment clé où ton attitude doit rester ouverte et respectueuse.",
+    "erreurs": [
+      "Insister lourdement sur le créneau proposé peut la bloquer.",
+      "Répondre avec un message négatif ou pressant fait fuir.",
+      "Ignorer ce genre de réponse donne l'impression que tu ne respectes pas ses disponibilités."
+    ],
+    "regle": "Accepte son indisponibilité clairement et propose une alternative légère sans pression.",
+    "generated_at": "2026-11-26"
+  },
+  "pourquoi-tu-mas-like": {
+    "slug": "pourquoi-tu-mas-like",
+    "last": "pourquoi tu m'as liké ?",
+    "context": [
+      [
+        "elle",
+        "salut"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "parce que t'as ce truc que j'ai pas pu ignorer",
+        "ta photo m'a répondu avant même que je lise ton profil",
+        "faut pas que je regrette d'avoir pas essayé"
+      ],
+      "drole": [
+        "j'ai cru que c'était un test, alors j'ai liké pour l'effet surprise",
+        "je voulais vérifier si t'étais aussi stylée que sur la photo ou si c'était un hologramme",
+        "parce que c'était la seule façon de te faire parler sans sonner creepy"
+      ],
+      "spicy": [
+        "parce que je voulais voir si t'étais aussi brûlante en vrai",
+        "j'ai liké pour te faire venir ici… et pas que pour discuter",
+        "parce que j'aime me mettre un peu de piquant dans la soirée"
+      ],
+      "romantique": [
+        "parce que ta lumière a traversé mon écran",
+        "parce que j'ai senti qu'on pourrait écrire quelque chose à deux",
+        "parce que j'aime les rencontres qui démarrent avec un vrai frisson"
+      ],
+      "mystere": [
+        "simplement parce que je devais le faire",
+        "parce que certaines raisons ne se disent pas tout de suite",
+        "parce que parfois c'est juste une question de timing"
+      ]
+    },
+    "titre_court": "Pourquoi m'as-tu likée ?",
+    "decodage": "Elle cherche à comprendre ce qui t'a attiré chez elle. C'est souvent une manière d'engager la conversation tout en jaugeant ton intérêt réel. Elle veut voir si ta réponse est sincère et personnalisée. Ce moment est clé pour créer du lien et montrer ton authenticité.",
+    "erreurs": [
+      "Répondre de façon vague ou générique, ça fait froid et peu engageant.",
+      "Sortir une réponse drague trop lourde ou clichée, ça rate souvent.",
+      "Éviter de prendre la question au sérieux ou passer à autre chose trop vite."
+    ],
+    "regle": "Sois clair, sincère et montre ce qui t'as vraiment plu chez elle, sans trop en faire.",
+    "generated_at": "2026-11-26"
+  },
+  "tu-parles-a-beaucoup-de-filles": {
+    "slug": "tu-parles-a-beaucoup-de-filles",
+    "last": "tu parles à beaucoup de filles ici ?",
+    "context": [
+      [
+        "moi",
+        "tu me fais rire toi, sérieux"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "juste assez pour savoir que t'es la meilleure conversation aujourd'hui",
+        "ça se compte sur les doigts d'une main, tu veux être comptée",
+        "je parle à qui me fait vibrer, et là t'es dans le top 3"
+      ],
+      "drole": [
+        "je suis en tournée, bientôt à ta porte",
+        "j'en parle juste assez pour avoir la meilleure réponse à ma question",
+        "je pratique la sélection naturelle, toi t'as l'air de tenir la pose"
+      ],
+      "spicy": [
+        "tu veux que je te dise, aucune ne me fait cet effet",
+        "je parle à qui me fait oublier l'écran",
+        "toi t'as l'exclusivité pour l'instant, profites en"
+      ],
+      "romantique": [
+        "je parle aux âmes qui savent vraiment me toucher, et la tienne éclaire la mienne",
+        "chaque mot avec toi est rare, c’est pas une question de quantité",
+        "j’écoute ce que ton regard ne dit pas, pas besoin d’un public"
+      ],
+      "mystere": [
+        "peut-être plus que tu ne le penses… ou moins",
+        "je choisis mes conversations, et la tienne est déjà rare",
+        "tu serais surprise de savoir à qui je parle"
+      ]
+    },
+    "titre_court": "Nombre de contacts ici ?",
+    "decodage": "Elle veut savoir si tu es sincère et unique ou juste en mode séduction multiple. Ce message traduit une pointe d'insécurité ou de curiosité sur ta disponibilité affective. C'est un test pour jauger ton intérêt réel. Le moment est clé pour montrer ton engagement ou ta transparence.",
+    "erreurs": [
+      "Mentir ou esquiver crée de la méfiance immédiate.",
+      "Répondre de manière trop technique ou froide fait perdre le côté humain.",
+      "Se vanter de parler à beaucoup nuit à la confiance."
+    ],
+    "regle": "Sois honnête, simple et montre que tu es spécial, pas juste ‘un parmi d’autres’.",
+    "generated_at": "2026-11-26"
+  },
+  "raconte-moi-un-truc-sur-toi": {
+    "slug": "raconte-moi-un-truc-sur-toi",
+    "last": "raconte moi un truc sur toi",
+    "context": [
+      [
+        "moi",
+        "bon, interrogatoire terminé de mon côté, à toi"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "je suis celui qui réserve des tables sans prévenir pour voir ta tête surprise",
+        "je passe pour un gars sérieux alors que je danse comme un fou quand personne regarde",
+        "j'ai déjà préparé notre discussion sur le pourquoi on rigole ensemble"
+      ],
+      "drole": [
+        "je perds toujours à mario kart mais c'est juste pour te faire plaisir",
+        "mon super pouvoir c'est de te faire rire même quand j'essaye pas",
+        "ma passion secrète ? les lessives à 3h du matin c'est un art"
+      ],
+      "spicy": [
+        "je sais que t'as envie que je parle mais imagine que je te chuchote ça au creux de l'oreille",
+        "je pourrais te raconter un truc mais ça serait encore mieux que je te le montre",
+        "entre toi et moi y'a des trucs qui se disent rien qu'en regardant"
+      ],
+      "romantique": [
+        "j'écris des poèmes que personne ne lit mais peut-être que je devrais t'en lire un un jour",
+        "y'a un côté de moi que je garde pour ceux qui savent écouter entre les lignes",
+        "je suis un livre ouvert mais avec des chapitres réservés aux moments qu'on créera"
+      ],
+      "mystere": [
+        "j'ai un truc que je ne dis qu'à ceux qui méritent vraiment d'entendre",
+        "tu devrais pas demander ça à tout le monde, c'est spécial pour toi",
+        "certaines vérités valent mieux quand elles restent cachées un moment"
+      ]
+    },
+    "titre_court": "Elle veut te découvrir",
+    "decodage": "Elle te demande de te dévoiler un peu plus, elle cherche à mieux te connaître au-delà des questions formelles. C'est un moment clé pour créer de la complicité et glisser une touche personnelle. Elle teste aussi ta capacité à partager sans te mettre sous pression.",
+    "erreurs": [
+      "Répondre avec un détail trop banal ou sans émotion, ce qui enlève de l'intérêt.",
+      "Raconter une anecdote trop longue ou confuse, ce qui peut perdre l'attention.",
+      "Être trop sobre ou mystérieux, ce qui donne l'impression de jouer un jeu trop distant."
+    ],
+    "regle": "Ouvre-toi simplement avec une anecdote sincère qui montre ta personnalité.",
+    "generated_at": "2026-11-26"
+  },
+  "tu-es-d-ou": {
+    "slug": "tu-es-d-ou",
+    "last": "t'es d'où ?",
+    "context": [
+      [
+        "moi",
+        "hello, toi aussi tu swipes au lieu de dormir ?"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "je viens de paris, mais je serai mieux à côté de toi ce soir",
+        "une adresse qui sera au-dela de la question si tu décroches un date",
+        "paris pour l'instant, mais j’ai envie de changer de décor avec toi"
+      ],
+      "drole": [
+        "de là où les meilleurs swipes commencent",
+        "j’suis d’un coin où les meufs comme toi swipent trop bien",
+        "d’un endroit où les nuits sont faites pour attendre un message sympa"
+      ],
+      "spicy": [
+        "paris, mais j’espère que tu comptes me faire changer d’endroit…",
+        "d’où tu veux, du moment que tu finis chez moi ce soir",
+        "d’un lieu assez secret pour t’y faire perdre si tu veux"
+      ],
+      "romantique": [
+        "je viens d’un endroit qui se souvient encore de nos futurs rendez-vous",
+        "entre ciel et terre, là où j’attends une belle rencontre comme toi",
+        "d’un coin calme où le temps s’arrête quand le regard se croise"
+      ],
+      "mystere": [
+        "d’un lieu qu’on découvre mieux en vrai",
+        "quelque part entre ici et partout, tu devras deviner…",
+        "d’un endroit qui reste à écrire, à condition que tu me rejoignes"
+      ]
+    },
+    "titre_court": "Elle demande ton origine",
+    "decodage": "Elle cherche à situer qui tu es, souvent pour savoir si vous êtes compatibles géographiquement. C'est un moyen simple et direct de lancer une conversation plus personnelle. Elle teste aussi ta réactivité et ta capacité à répondre simplement. Ce message marque une étape pour passer du banal au concret.",
+    "erreurs": [
+      "Répondre trop vaguement ou avec un détour, ce qui peut frustrer.",
+      "Ignorer la question ou répondre par une autre question.",
+      "Rentrer dans des détails inutiles ou trop personnels trop vite."
+    ],
+    "regle": "Réponds simplement et clairement pour montrer que tu es ouvert et direct.",
+    "generated_at": "2026-11-26"
+  },
+  "tu-me-fais-rire": {
+    "slug": "tu-me-fais-rire",
+    "last": "tu me fais trop rire 😂",
+    "context": [
+      [
+        "moi",
+        "j'ai raté mon train, mon café et ma vie, mais j'ai trouvé une place de parking en bas de chez moi donc journée réussie"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "alors on oublie les trains ratés et on trouve un resto qui rattrape tout ça ?",
+        "j'ai peut-être raté mon café mais je sais déjà où on se voit pour mon prochain pari",
+        "je suis joueur, je parie que je te ferai rire encore plus en face"
+      ],
+      "drole": [
+        "attends tu sais que c'est que la moitié de mes talents ?",
+        "t'inquiète tu vas finir par me maudire pour mes punchlines trop efficaces",
+        "j'ai même pas réussi à faire perdre à mon chat un pari ce matin, niveau zéro"
+      ],
+      "spicy": [
+        "tu rigoles mais j'ai réservé le canapé pour nous, le film reste à choisir…",
+        "j'ai raté mon train mais pas le moment qu'on va passer ensemble",
+        "si j'ai trouvé une place en bas de chez moi, c'est parce que j'ai une place réservée pour toi dans mes plans"
+      ],
+      "romantique": [
+        "quand tu ris, tout mon chaos devient calme",
+        "ton rire, le meilleur remède à mes journées ratées",
+        "j'aimerais que ce soit ton sourire qui me donne le rythme ce soir"
+      ],
+      "mystere": [
+        "je pourrais te dire que c'est ton rire le vrai coup de chance aujourd'hui",
+        "certaines journées commencent mal, attention, la suite est souvent plus intense",
+        "pauvre place de parking, elle vient de décrocher un ticket pour un jeu qui ne fait que commencer"
+      ]
+    },
+    "titre_court": "Elle rit avec plaisir",
+    "decodage": "Elle apprécie ton sens de l'humour. Ce message montre qu'elle est à l'aise et qu'elle aime l'échange léger et drôle. C'est un signe positif qui ouvre la porte à plus de complicité. Elle te donne un feu vert pour continuer sur ce ton détendu.",
+    "erreurs": [
+      "Répondre froidement ou sans humour casse le rythme de la conversation.",
+      "Trop en faire avec des blagues peut paraître lourd ou forcé.",
+      "Ignorer son message et changer rapidement de sujet montre un manque d'attention."
+    ],
+    "regle": "Reste naturel, joue avec l'humour et confirme cet échange positif.",
+    "generated_at": "2026-11-26"
+  },
+  "on-se-connait": {
+    "slug": "on-se-connait",
+    "last": "on se connaît ?",
+    "context": [
+      [
+        "moi",
+        "ta story au concert, tu étais devant la scène ou tu as zoomé ?"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "on a jamais dit que c'était obligatoire pour rigoler un peu hein",
+        "non mais on peut commencer si tu veux",
+        "pas encore mais ça peut changer"
+      ],
+      "drole": [
+        "j'aime bien commencer par la base avant de monter en puissance",
+        "et toi t'es plutôt fan du live ou du zoom ?",
+        "je me chauffe tranquille, pas d'urgence"
+      ],
+      "spicy": [
+        "je me chauffe tranquille, pas d'urgence",
+        "pas encore mais ça peut changer",
+        "on peut commencer si tu veux"
+      ],
+      "romantique": [
+        "je sais pas encore, mais j'ai l'impression qu'on pourrait vite apprendre à se connaître",
+        "pas encore, mais j'aime bien les surprises",
+        "peut-être qu'on se découvrira mieux au fil du temps"
+      ],
+      "mystere": [
+        "ça reste à voir",
+        "je préfère laisser le mystère s'installer",
+        "l'histoire n'est pas encore écrite"
+      ]
+    },
+    "titre_court": "Elle doute de toi",
+    "decodage": "Elle ne se souvient pas de toi, elle remet en question votre lien. Souvent, c’est un moyen doux pour dire qu’elle ne te connaît pas ou qu'elle veut s'assurer de qui tu es. C’est un moment où il faut rassurer sans en faire trop. Il faut montrer que tu es authentique et que tu respectes son besoin de clarifier.",
+    "erreurs": [
+      "Répondre agressivement ou sur la défensive, ce qui ferme la conversation.",
+      "Mentir ou inventer un lien pour impressionner, ça décrédibilise.",
+      "Entrer dans une explication compliquée qui noie le vrai sujet."
+    ],
+    "regle": "Sois simple, clair, et confirme le contexte sans brusquer.",
+    "generated_at": "2026-11-26"
+  },
+  "je-suis-fatiguee": {
+    "slug": "je-suis-fatiguee",
+    "last": "je suis crevée là",
+    "context": [
+      [
+        "moi",
+        "alors cette journée ?"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "repos obligatoire et moi qui m'occupe de toi, on commence quand ?",
+        "je te propose un verre en mode détente, vendredi ?",
+        "je réserve le canapé et un bon film, t'es partante ?"
+      ],
+      "drole": [
+        "je suis crevé rien qu'à te lire, faut que tu me files ton secret",
+        "tu tiens jusqu'à ce qu'on se voie ou c'est un genre ?",
+        "je te préviens je suis presque aussi crevé que toi donc on fait la sieste ensemble ?"
+      ],
+      "spicy": [
+        "je parie que tu préfères que je te prenne en charge direct... au lit",
+        "faudra qu'on transforme cette fatigue en énergie différemment",
+        "j'espère que c'est pas ta façon subtile de me dire viens chez moi"
+      ],
+      "romantique": [
+        "ta fatigue est la preuve que t'as tout donné aujourd'hui",
+        "je parie que même crevée, ton sourire garde le pouvoir d'éclairer la pièce",
+        "je voudrais être la raison pour laquelle tu oublies cette fatigue ce soir"
+      ],
+      "mystere": [
+        "la fatigue cache quelque chose de plus intéressant j'espère",
+        "je me demande ce qui t'a vraiment épuisée",
+        "tu vas me dire que c'est pas seulement la journée qui te fatigue"
+      ]
+    },
+    "titre_court": "Elle est fatiguée",
+    "decodage": "Elle te dit qu'elle est fatiguée, donc son énergie est basse. Elle n'a pas envie de faire un long échange. C'est un signal pour être compréhensif et ne pas insister lourdement. En même temps, elle reste en contact, donc elle valorise un minimum l'échange.",
+    "erreurs": [
+      "Insister pour avoir des détails quand elle dit qu'elle est crevée.",
+      "Répondre avec un message long ou trop enthousiaste qui demande de l'énergie.",
+      "Ignorer son état et lancer un nouveau sujet trop vif ou compliqué."
+    ],
+    "regle": "Sois bref, empathique et léger, montre que tu respectes son état.",
+    "generated_at": "2026-11-26"
+  },
+  "jaime-pas-parler-par-message": {
+    "slug": "jaime-pas-parler-par-message",
+    "last": "j'aime pas trop parler par message",
+    "context": [
+      [
+        "moi",
+        "t'es plutôt pizza ou sushi ?"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "tkt jvais pas t'envahir de messages, on garde ça simple et efficace",
+        "on va pas faire un roman ici, t'es plutôt du genre à parler en vrai ?",
+        "pizza ou sushi ça se choisit sans débat inutile, le reste on le garde pour un vrai échange"
+      ],
+      "drole": [
+        "bon va falloir qu'on s'invente un code secret pour parler alors",
+        "je propose que notre conversation soit en mode morse, ça ira plus vite",
+        "parler peu, mais parler bien, une nouvelle règle ?"
+      ],
+      "spicy": [
+        "tu parles peu par message, mais je te parie que tu parles beaucoup mieux en vrai…",
+        "alors on parle pas ici, mais chez moi, tu serais plus bavarde ?",
+        "j'aime l'idée de découvrir ce que tu caches quand t'es pas derrière un écran"
+      ],
+      "romantique": [
+        "parfois les mots sont moins forts que les silences qu'on choisit ensemble",
+        "j'aime l'idée de garder nos vrais échanges pour quand on se voit",
+        "parler moins ici pour mieux se comprendre ailleurs, ça me plait"
+      ],
+      "mystere": [
+        "parler peu, c’est parfois parler vrai",
+        "j’ai l’impression que derrière ce silence il y a beaucoup à découvrir",
+        "certaines conversations valent mieux qu’on les garde pour après…"
+      ]
+    },
+    "titre_court": "Préférence pour l'oral",
+    "decodage": "Elle préfère les échanges en direct, peut-être pour éviter les malentendus. C'est un signe qu'elle valorise la qualité des interactions plus que la quantité. Elle peut trouver les messages écrits trop lents ou impersonnels pour créer une vraie connexion.",
+    "erreurs": [
+      "Insister lourdement pour continuer par message sans reconnaître son ressenti.",
+      "Répondre par des messages trop longs ou trop nombreux, ce qui peut la décourager.",
+      "Ignorer son besoin d'authenticité et passer trop vite à des sujets superficiels."
+    ],
+    "regle": "Respecte son besoin d'échange direct, propose un appel ou un rendez-vous plutôt que de forcer le texte.",
+    "generated_at": "2026-11-26"
+  },
+  "reponse-a-ma-story": {
+    "slug": "reponse-a-ma-story",
+    "last": "😂😂",
+    "context": [
+      [
+        "moi",
+        "[il a posté une story de lui qui rate une pâte à crêpes]"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "la prochaine crêpe je la réussis et t'invite à la goûter, t'es dispo quand ?",
+        "on oublie la pâte foirée, je choisis le resto et tu choisis le dessert, marché conclu ?",
+        "raté ce coup-ci mais je prends le lead pour un vrai moment réussi, tu signes où ?"
+      ],
+      "drole": [
+        "je gère mal la pâte mais je maîtrise bien l'art du raté culinaire",
+        "prochaine étape : concours du pire cuistot, je compte sur toi pour perdre avec moi",
+        "j'aurai presque pu ouvrir un musée des fautes de cuisine, t'es curieuse ?"
+      ],
+      "spicy": [
+        "la pâte est ratée mais jte promets que la suite sera bien plus chaude",
+        "si tu veux on se refait ça en live, jte préviens ça peut finir en dessert sexy",
+        "tu crois que cuisiner ensemble ça excite autant que ça foire ? j'suis prêt à tester"
+      ],
+      "romantique": [
+        "même ratée ta réaction vaut toutes les crêpes du monde",
+        "j'aime bien quand même les imprévus, ils rendent les moments vrais, comme celui-ci",
+        "si la vie était une recette, toi tu serais l'ingrédient qui rend tout meilleur"
+      ],
+      "mystere": [
+        "ça te dit que je te montre mes talents cachés hors cuisine ?",
+        "le pire c'est pas la pâte, j'ai une autre surprise en réserve…",
+        "la crêpe c'est qu'un début, le meilleur arrive après"
+      ]
+    },
+    "titre_court": "Elle trouve ça drôle",
+    "decodage": "Le « 😂😂 » montre qu'elle a apprécié ton échec en cuisine sans malice. C'est un signe léger de complicité, elle partage un moment de détente avec toi. Ce rire dans l'échange invite à rester sur un ton fun et naturel. Elle teste aussi ta capacité à prendre les choses avec humour.",
+    "erreurs": [
+      "Essayer de se justifier ou s'excuser pour l'échec, ce n'est pas attendu.",
+      "Réagir avec trop de sérieux ou de déception, ça casse la bonne ambiance.",
+      "Passer directement à un autre sujet sans rebond humoristique."
+    ],
+    "regle": "Réponds léger et drôle pour renforcer la complicité, garde le flow naturel.",
+    "generated_at": "2026-11-26"
+  },
+  "tu-es-mignon": {
+    "slug": "tu-es-mignon",
+    "last": "t'es mignon",
+    "context": [
+      [
+        "moi",
+        "bon dis moi un truc que personne sait sur toi"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "jvais prendre ça comme une preuve que t'as pas peur de me dire la vérité",
+        "me dis pas que t'es déjà en train de chercher la suite",
+        "pas mal pour un début, faut voir la suite"
+      ],
+      "drole": [
+        "t'es mignon toi aussi ou c'est réservé à moi",
+        "jvais commencer à croire que t'es habituée à dire les trucs qui te passent par la tête",
+        "t'as pas peur que j'abuse avec des compliments comme ça ?"
+      ],
+      "spicy": [
+        "j'aime bien quand tu viens me surprendre comme ça...",
+        "c'est mignon mais jte parie que tu peux faire encore mieux",
+        "attends de voir ce que j'ai d'autre en stock"
+      ],
+      "romantique": [
+        "tu sais que ton compliment là vient d'allumer un truc chez moi",
+        "ça me donne envie de sourire toute la journée",
+        "ton 't'es mignon' est déjà un bon début d'histoire"
+      ],
+      "mystere": [
+        "c'est drôle comme un seul mot peut en dire beaucoup",
+        "je me demande ce que tu caches derrière ça",
+        "t'es mignon, mais pas autant que ce que tu laisses deviner"
+      ]
+    },
+    "titre_court": "Compliment et ouverture",
+    "decodage": "Elle te lance un compliment simple qui montre un intérêt ou une appréciation amicale. C'est un signal positif dans la conversation, une ouverture pour poursuivre l'échange. Elle se montre accessible et joue peut-être la carte de la légèreté. Tu peux intégrer cette dynamique pour approfondir sans brusquer.",
+    "erreurs": [
+      "Répondre par un compliment inverse qui peut sembler forcé.",
+      "Ignorer le compliment et changer de sujet brusquement.",
+      "Trop vite chercher à draguer lourdement ou sexualiser la conversation."
+    ],
+    "regle": "Accueille le compliment avec simplicité et relance avec naturel.",
+    "generated_at": "2026-11-26"
+  },
+  "on-se-voit-quand": {
+    "slug": "on-se-voit-quand",
+    "last": "on se voit quand du coup ?",
+    "context": [
+      [
+        "moi",
+        "ça te dit de continuer cette conversation autour d'un verre ?"
+      ],
+      [
+        "elle",
+        "grave"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "vendredi soir 20h un bar avec une lumière parfaite j'attends ta confirmation",
+        "ok mercredi 20h je connais un spot où on oubliera le monde",
+        "j'suis prêt à te faire changer d'avis dès vendredi tu viens"
+      ],
+      "drole": [
+        "on peut dire demain 19h et tu verras pourquoi c'est grave une bonne idée",
+        "bro un verre au parc ou on reste à la maison et on boit direct au lit",
+        "un verre au musée ou c'est trop chill"
+      ],
+      "spicy": [
+        "ok vendredi soir le film c'est nous deux le décor t'es toi",
+        "y a deux options chez moi ou dehors tu choisis",
+        "alors jeudi on transforme un verre en soirée dont tu te souviendras"
+      ],
+      "romantique": [
+        "mercredi 19h tu peux venir jte garde une place spéciale",
+        "un verre au marché nocturne tu verras pourquoi ça vaut le détour",
+        "je connais un endroit où on va pas juste boire mais découvrir un truc"
+      ],
+      "mystere": [
+        "tu me dis quand t'es libre moi je réserve l'endroit",
+        "viens jeudi et on verra ce que la nuit nous dira",
+        "ok mercredi à 19h mais la vraie question c'est ce qu'on va faire après"
+      ]
+    },
+    "titre_court": "Proposition de rendez-vous",
+    "decodage": "Elle montre clairement son intérêt pour te voir. Elle attend que tu prennes l'initiative de fixer un jour. C’est un moment clé où tu passes de la discussion à l'action. Elle cherche quelqu’un qui sait ce qu’il veut, sans hésiter.",
+    "erreurs": [
+      "Ne pas répondre directement, c’est perdre l’opportunité.",
+      "Proposer une date vague ou une plage horaire large, ça refroidit.",
+      "Trop tergiverser ou demander son agenda en détail, ça fait perdre du temps."
+    ],
+    "regle": "Propose une date précise et concrète, sois clair et ferme.",
+    "generated_at": "2026-11-26"
+  },
+  "tes-un-charmeur": {
+    "slug": "tes-un-charmeur",
+    "last": "t'es un charmeur toi 😏",
+    "context": [
+      [
+        "moi",
+        "ta bio dit que tu cuisines bien, j'exige une preuve"
+      ]
+    ],
+    "replies": {
+      "classe": [
+        "charmeur ? c'est que le début",
+        "cette bio elle allait forcément me trahir",
+        "t'es prête à tester mes preuves alors ?"
+      ],
+      "drole": [
+        "un cinéma ? MDRRRRRR",
+        "charmeur oui, mais seulement pour les bonnes raisons",
+        "j'ai un doctorat en charme stp"
+      ],
+      "spicy": [
+        "je vais pas te convaincre, je vais te faire goûter",
+        "tu veux une démo live ou tu préfères garder le mystère ?",
+        "si je te charme c'est que t'as un secret à dévoiler"
+      ],
+      "romantique": [
+        "ton charme m'a surpris plus que ta cuisine",
+        "chaque plat raconte une histoire, j'espère qu'on en écrira une",
+        "tu sais que derrière un charmeur, y'a souvent un cœur qui s'attache"
+      ],
+      "mystere": [
+        "je joue le charmeur, mais pas sûr de qui vraiment je suis encore",
+        "la bio ne dit pas tout, attends de voir",
+        "parfois le mystère est la meilleure des épices"
+      ]
+    },
+    "titre_court": "Tu joues le charmeur",
+    "decodage": "Elle reconnaît que tu sais poser un compliment avec humour. Elle est un peu amusée et veut voir si tu vas continuer dans ce ton léger. Elle teste ton authenticité et ton aisance dans le jeu de séduction. C'est un moment pour renforcer la complicité et l'intérêt.",
+    "erreurs": [
+      "Confondre charmeur avec manipulateur, ça tue le feeling.",
+      "Répondre trop sérieusement ou perdre le ton léger.",
+      "Passer directement à un compliment exagéré sans naturel."
+    ],
+    "regle": "Reste drôle et authentique sans jamais forcer le charme.",
+    "generated_at": "2026-11-26"
+  }
+}

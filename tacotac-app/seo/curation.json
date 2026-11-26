@@ -1,0 +1,21 @@
+{
+  "_lisezmoi": "Sélection manuelle (26/11/26) des sorties de seo/pages.json publiées sur /repondre. Indices = position dans pages.json[slug].replies[ton]. Une page absente d'ici n'est PAS publiée. Les textes ne sont jamais réécrits à la main : ce sont de vraies sorties du moteur de l'app.",
+  "tu-fais-quoi-ce-week-end": { "classe": [0, 2], "drole": [2, 1], "spicy": [0, 1], "romantique": [1], "mystere": [2] },
+  "haha": { "classe": [2, 0], "drole": [0, 2], "spicy": [0], "romantique": [1], "mystere": [0] },
+  "mdr": { "classe": [0, 2], "drole": [2, 1], "spicy": [1], "romantique": [0], "mystere": [2] },
+  "tu-cherches-quoi-ici": { "classe": [0, 2], "drole": [1], "spicy": [0, 1], "romantique": [0], "mystere": [1] },
+  "ok": { "classe": [0, 2], "drole": [0], "spicy": [0], "romantique": [2], "mystere": [0, 2] },
+  "bonne-nuit": { "classe": [1, 0], "drole": [0, 2], "spicy": [0], "romantique": [1], "mystere": [1] },
+  "tu-fais-quoi-dans-la-vie": { "classe": [1], "drole": [0, 2], "spicy": [1], "romantique": [0], "mystere": [0] },
+  "je-suis-occupee": { "classe": [0, 2], "drole": [0, 2], "spicy": [], "romantique": [1], "mystere": [2] },
+  "pourquoi-tu-mas-like": { "classe": [0, 1], "drole": [1, 2], "spicy": [], "romantique": [2], "mystere": [1] },
+  "tu-parles-a-beaucoup-de-filles": { "classe": [0], "drole": [2, 1], "spicy": [0, 2], "romantique": [1], "mystere": [1] },
+  "raconte-moi-un-truc-sur-toi": { "classe": [1], "drole": [0, 2], "spicy": [1], "romantique": [2], "mystere": [0] },
+  "tu-me-fais-rire": { "classe": [0], "drole": [0], "spicy": [1], "romantique": [1], "mystere": [0] },
+  "je-suis-fatiguee": { "classe": [1], "drole": [1, 2], "spicy": [1], "romantique": [0], "mystere": [1] },
+  "jaime-pas-parler-par-message": { "classe": [1, 2], "drole": [2, 0], "spicy": [2], "romantique": [1], "mystere": [0] },
+  "reponse-a-ma-story": { "classe": [0, 1], "drole": [0, 1], "spicy": [], "romantique": [1], "mystere": [0] },
+  "tu-es-mignon": { "classe": [2, 0], "drole": [0, 2], "spicy": [2, 1], "romantique": [2], "mystere": [2] },
+  "on-se-voit-quand": { "classe": [0, 1], "drole": [0], "spicy": [2], "romantique": [1], "mystere": [0] },
+  "tes-un-charmeur": { "classe": [0, 1], "drole": [2, 1], "spicy": [1], "romantique": [2], "mystere": [1] }
+}
